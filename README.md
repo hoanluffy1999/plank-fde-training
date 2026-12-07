@@ -28,3 +28,14 @@ Every verified day appears on your public profile at
 `joinplank.com/fde/<your-github-login>`, with what you shipped and the skills
 it added. The repository description links to it; add the same link as the
 repository's website so it shows under the name.
+
+## Getting started
+
+WorkBot is a Next.js app (App Router, TypeScript, Tailwind CSS, `src/`).
+It needs Node 20.9 or later; `.nvmrc` pins Node 24.
+
+```bash
+nvm use
+pnpm install
+pnpm dev       # http://localhost:3000
+```
