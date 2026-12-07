@@ -7,6 +7,8 @@
  */
 export const env = {
   nodeEnv: process.env.NODE_ENV ?? "development",
-  /** "production", "preview" or "development" on Vercel; undefined locally. */
+  /** Set by Vercel: "production", "preview" or "development". Unset locally. */
   vercelEnv: process.env.VERCEL_ENV,
+  /** Set by Vercel: the full SHA of the deployed commit. Unset locally. */
+  vercelGitCommitSha: process.env.VERCEL_GIT_COMMIT_SHA,
 } as const;
